@@ -38,29 +38,6 @@ def removeCoins(n: int, coins: list[str]) -> tuple[bool, list[int]]:
     return True, flips
 
 
-def verify_sequence(coins: list[str], flips: list[int]) -> bool:
-    """Simulates the removal sequence on the original row to verify validity."""
-    row = [c.upper() for c in coins]
-    n = len(row)
-
-    if len(flips) != n:
-        return False
-
-    for idx in flips:
-        if idx < 0 or idx >= n or row[idx] != 'H':
-            return False
-
-        # Remove the coin
-        row[idx] = None
-
-        # Flip immediate original neighbors if still present
-        if idx - 1 >= 0 and row[idx - 1] is not None:
-            row[idx - 1] = 'T' if row[idx - 1] == 'H' else 'H'
-        if idx + 1 < n and row[idx + 1] is not None:
-            row[idx + 1] = 'T' if row[idx + 1] == 'H' else 'H'
-
-    return all(c is None for c in row)
-
 
 if __name__ == "__main__":
     test_cases = [
