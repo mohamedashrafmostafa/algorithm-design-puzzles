@@ -17,7 +17,7 @@ Ain Shams University · Faculty of Engineering · Computer Engineering and Softw
 
 This repository contains our group solutions to eight classic algorithm-design puzzles. Each puzzle must be solved with a **specific algorithmic paradigm** (Greedy, Brute Force, Decrease and Conquer, Iterative Improvement, Dynamic Programming, Divide and Conquer).
 
-> **Core rule:** every task must strictly use its assigned paradigm, even when another paradigm would be more natural or efficient.
+>
 
 | Task                             | Summary                                                                                                                                                                                           |
 | -------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -52,14 +52,14 @@ algorithm-design-puzzles/
 
 ## 👥 Team Members & Responsibilities
 
-| #   | Name                    | Student ID | Assigned Task(s) |
-| --- | ----------------------- | ---------- | ---------------- |
-| 1   | Amr Ahmed Nagy          | 2300162    | 2, 7             |
-| 2   | Mohamed Ashraf Mohamed  | 2300475    | 1, 4             |
-| 3   | Omar Ahmed Morshed      | 2300131    | 6                |
-| 4   | Ali Ahmed Ayman         | 2300346    | 5                |
-| 5   | Wesam Ayman AbdElFattah | 2300627    | 3                |
-| 6   | Omar Ahmed Mohamed      | 2300164    | 8                |
+| #   | Name                    | ID      | Assigned Task(s) |
+| --- | ----------------------- | ------- | ---------------- |
+| 1   | Amr Ahmed Nagy          | 2300162 | 2, 7             |
+| 2   | Mohamed Ashraf Mohamed  | 2300475 | 1, 4             |
+| 3   | Omar Ahmed Morshed      | 2300131 | 6                |
+| 4   | Ali Ahmed Ayman         | 2300346 | 5                |
+| 5   | Wesam Ayman AbdElFattah | 2300627 | 3                |
+| 6   | Omar Ahmed Mohamed      | 2300164 | 8                |
 
 ---
 
