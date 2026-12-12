@@ -44,7 +44,6 @@ algorithm-design-puzzles/
 ├── Task6.py        # Killing Squares         (Dynamic Programming)
 ├── Task7.py        # Poisoned Wine           (Divide and Conquer)
 ├── Task8.py        # Colored Tromino Tiling  (Divide and Conquer)
-├── tests/          # Test inputs for each task
 └── README.md
 ```
 
